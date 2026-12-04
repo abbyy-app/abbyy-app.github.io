@@ -1,0 +1,1002 @@
+# Paper to Text Guide: all guides
+
+# ABBYY FineReader PDF: what it does, what it costs and where it stops
+
+URL: https://abbyy-app.github.io/index.html
+Updated: 2026-12-04
+
+ABBYY FineReader PDF turns scans into editable text and edits PDF files on Windows, with a narrower OCR edition for Mac. This guide sets out editions, prices, trial limits and requirements.
+
+## Key facts
+
+- Windows version: 16
+- Standard: $99 a year
+- Corporate: $165 a year
+- Mac: $69 a year
+- Trial: 7 days, 100 pages
+- OCR languages: 198, vendor figure
+- Checked: 2026-12-04
+
+ABBYY FineReader PDF is a desktop program that recognizes text in scans, converts PDF files to Word, Excel and other formats, and on Windows also edits, protects and signs PDF files. Standard costs $99 a year, Corporate $165 a year and the Mac edition $69 a year. A 7 day trial with 100 pages of conversion is free and needs no payment details.
+
+## What the program is for
+
+ABBYY FineReader PDF combines two jobs. The first is optical character recognition, known as OCR: it reads the letters in a scan, a photo or an image only PDF and produces text you can search, copy and edit. The second is everyday PDF work such as editing, commenting, forms, redaction and digital signatures.
+The vendor describes the Windows product as software installed on your own computer, for individual users and for businesses. That makes it a natural candidate for people with paper archives, contracts that come back as scans, or tables trapped inside images. If your files are ordinary PDFs and you only need to read them, you probably do not need to pay for it.
+The main work of the app is explained in [the guide to recognizing a scanned PDF](ocr-scanned-pdf.html), and the overall judgement is in [the scored review](review.html).
+
+> Turn the scan into text.
+Pay only for the edition that does your job.
+
+## Main features on Windows
+
+- Recognize scans: Reads text in scans, images and image only PDFs, with 198 recognition languages according to the vendor.
+- Edit and organize: Changes text in PDF files and rearranges pages in one window.
+- Convert: Saves PDFs to Word, Excel and more than 15 other formats, or to searchable PDF.
+- Compare: Finds text differences between two versions of a document, even when one is a scan. Corporate only.
+- Hot Folder: Converts files dropped into a folder, up to 5,000 pages a month. Corporate only.
+- Protect and sign: Redacts text, removes hidden data, controls access and applies or verifies digital signatures.
+
+## The three editions at a glance
+
+There are three paid desktop editions. Two run on Windows and share the same base, and one runs on macOS with a smaller PDF toolset.
+| Edition | Yearly price | Best for |
+|---|---|---|
+| Standard for Windows | $99 | OCR, conversion and PDF editing by one person |
+| Corporate for Windows | $165 | Comparing document versions and unattended conversion |
+| Mac | $69 | OCR and conversion on macOS, with viewing and comments |
+The line between the Windows editions is drawn in [Standard compared with Corporate](standard-vs-corporate.html). Monthly and three year prices, renewal and cancelling are on [the pricing page](pricing.html). Apple users should read [what the Mac edition leaves out](mac.html) before paying.
+
+## What your computer needs
+
+| Requirement | Windows | Mac |
+|---|---|---|
+| System | Windows 11 or 10, 64 bit | macOS 12 or later |
+| Memory | 2 GB minimum, 4 GB recommended | 4 GB |
+| Disk | 1.6 GB to install, 1.6 GB free to work | About 3 GB |
+| Internet | Needed to activate the serial number | Not stated in the extract read |
+These figures come from search extracts of the vendor's specification pages and administrator guide. The memory recommendation appears in the guide and brochure, while the specification page gives only the minimum.
+
+## Limits worth knowing first
+
+- Standard has no document comparison and no Hot Folder.
+- The trial counts pages: 100 for an individual, even if days remain.
+- The Mac edition creates PDFs from scans and paper only.
+- All individual prices shown by the vendor are subscriptions; no one time price appears on the page read.
+- Converting Word or Excel files to PDF needs Microsoft Office or LibreOffice on the computer since Release 3, according to a support article seen in a search extract.
+
+## Try it on your own scans
+
+OCR results depend on the paper, the scanner and the language, so the sensible check is a handful of your own worst pages. The route to the official trial, with requirements and activation notes, is on [the download page](download.html).
+
+## FAQ
+
+**What is ABBYY FineReader PDF used for?**
+
+It converts scans, photos and image only PDFs into searchable or editable text. The Windows editions also edit, protect, sign and organize PDF files. Corporate adds document comparison and scheduled conversion.
+
+**Is FineReader PDF free?**
+
+No, it is paid software with a free trial. The individual trial runs for 7 days and allows 100 pages of conversion. After that you need a subscription for full use.
+
+**What is the current version?**
+
+The vendor's pages describe the Windows product as version 16. A search extract of its release listing named Release 2026.6.3, build 16.26.6.6004, but that listing looked about six months old. A newer build may exist.
+
+**Does it work on Mac?**
+
+Yes, there is a separate Mac edition at $69 a year. The vendor says it has the same OCR capabilities but a limited PDF feature set. It is sold yearly or for three years, with no monthly plan.
+
+**How many languages can it read?**
+
+The vendor's product pages give 198 recognition languages. One of its help pages, seen in a search extract, says 201. Check the language list for your own language before buying.
+
+## Sources
+
+- [ABBYY: product overview, key features and facts](https://pdf.abbyy.com/)
+- [ABBYY: Windows feature overview](https://pdf.abbyy.com/how-to/)
+- [ABBYY: business licence types and product questions](https://pdf.abbyy.com/licensing/pricing/)
+
+
+---
+
+# ABBYY FineReader review: strong OCR focus, with limits to read before paying
+
+URL: https://abbyy-app.github.io/review.html
+Updated: 2026-12-04
+
+This ABBYY FineReader review weighs version 16 from published vendor material: what the editions include, where the limits sit and who gets value from the subscription.
+
+## Key facts
+
+- Score: 8.1 / 10, editorial
+- Basis: Published vendor material
+- Best at: Scans and conversion
+- Windows from: $99 a year or $16 a month
+- Mac from: $69 a year
+- Missing in Standard: Compare, Hot Folder
+- Checked: 2026-12-04
+
+FineReader PDF is a good choice if scans and paper are a large part of your work, and it scores 8.1 out of 10 here. Standard at $99 a year suits one person who needs OCR plus PDF editing. Corporate at $165 a year makes sense if you compare document versions or convert files on a schedule. The Mac edition is mainly an OCR tool.
+
+## Verdict (8.1/10)
+
+The score is an editorial judgement from published features, prices and terms. It is not a benchmark and no accuracy measurement stands behind it. Points come from the breadth of OCR and PDF work in one desktop program, the clear monthly option on Windows and a trial that opens the top edition. Points are lost for the Mac gap, the page cap on the trial and unclear refund terms.
+
+## What this review is based on
+
+This ABBYY FineReader review uses the vendor's product, feature, licensing, trial and pricing pages, read on copies dated 4 December 2026. Requirements, help articles and licence wording came from search extracts. Customer quotes on the vendor's home page were ignored because the seller picked them.
+
+## OCR and conversion
+
+Recognition is the core. The vendor lists 198 languages and says the program produces searchable PDFs that follow ISO specifications, along with Word, Excel and more than 15 other formats. Its feature list, seen in a search extract, claims accuracy of up to 99.8% and dictionary support for 53 languages. Treat the accuracy number as a best case from the seller: poor scans, small print and the wrong language setting all pull results down.
+For difficult pages there is an OCR Editor, where you can check recognition areas, correct text and clean up page images. That matters more than a headline percentage, because real archives contain bad pages.
+
+## PDF editing, forms and protection
+
+On Windows the app edits and organizes PDF files, adds comments and markup, builds fillable forms, redacts text, removes hidden data and works with digital signatures. The features page presents these as one application, which is the practical appeal: a scan can be recognized, corrected, redacted and signed without moving it between programs.
+One catch is easy to miss. A support article seen in a search extract says the conversion of Word, Excel, HTML and similar files to PDF was dropped from the program itself in Release 3, in March 2023, together with its virtual printer. With Microsoft Office or LibreOffice installed most of it continues to work. Without either, the vendor points to the Microsoft Print to PDF printer in Windows.
+
+## Document comparison and Hot Folder
+
+Comparison is the feature that separates this program from ordinary editors. It finds text differences between two versions even when one is a scan, and the user guide extract says results can be saved as Word with Track Changes, as a PDF with comments or as a Word table. Hot Folder converts files on a schedule, up to 5,000 pages every 30 days.
+Both belong to Corporate. [The edition comparison](standard-vs-corporate.html) helps you decide whether they are worth $66 more a year.
+
+## Pros and cons
+
+Pros:
+- Recognition languages cover far more than the common European set
+- Windows monthly plan at $16 for short projects
+- Trial opens Corporate features without payment details
+- Runs as software installed on your own computer
+- Natural persons may install on one desktop and one portable computer, though not use both at once
+Cons:
+- Comparison and Hot Folder are Corporate only
+- Trial stops at 100 converted pages
+- Mac edition creates PDFs from scans and paper only
+- No one time licence price on the page read
+- Refund terms for direct purchases are not set out on the pricing page
+The two computer rule comes from a support article and licence extract. A company using a Standalone licence may use it on one computer only.
+
+## Who should buy it, and who should not
+
+- Buy Standard if you digitize paper, convert PDFs to Word or Excel and edit the result on Windows.
+- Buy Corporate if you check contract versions or need unattended conversion.
+- Pick the monthly plan for a single archive project of a few weeks.
+- Skip it if you only read and comment on PDFs.
+- Look at [other OCR and PDF programs](alternatives.html) if you need a one time licence.
+If Acrobat is already on your shortlist, [the comparison with Adobe Acrobat](vs-adobe-acrobat.html) covers price, OCR and version checks. Full plan arithmetic is on [the price page](pricing.html).
+
+## How to decide in an afternoon
+
+Collect ten pages that represent your real work: a clean print, a skewed scan, a table, a page in each language you need and one poor photocopy. Use the trial on them and stop before you spend the 100 pages. The official trial route is on [the download page](download.html).
+
+## FAQ
+
+**Is ABBYY FineReader worth it?**
+
+It is worth paying for if you regularly turn scans or image only PDFs into usable text. At $99 a year for Standard, a few saved hours of retyping can justify it. If you only read PDFs, a free viewer is enough.
+
+**How accurate is the OCR?**
+
+The vendor claims up to 99.8% in a feature list seen as a search extract. Accuracy on your files depends on resolution, print quality and language settings. No independent measurement was made for this review.
+
+**Does FineReader PDF edit PDFs or only scan them?**
+
+The Windows editions edit and organize PDF files as well as recognizing scans. They also handle comments, forms, redaction and signatures. The Mac edition focuses on OCR, conversion, viewing and annotation.
+
+**Is it a subscription?**
+
+Yes, the individual plans on the vendor's price page are monthly, yearly or three yearly on Windows, and yearly or three yearly on Mac. They bill automatically. No one time price appears on the page read.
+
+**Is version 15 still supported?**
+
+A vendor notice seen in a search extract gives 1 October 2025 as the end of support and end of life date for version 15 on Windows. It says existing licences remain valid under their terms. Version 16 is the successor.
+
+## Sources
+
+- [ABBYY: Windows feature overview](https://pdf.abbyy.com/how-to/)
+- [ABBYY: product overview and key features](https://pdf.abbyy.com/)
+- [ABBYY: business licence types and product questions](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: Mac feature overview](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)
+
+
+---
+
+# ABBYY FineReader price: Standard, Corporate and Mac plans
+
+URL: https://abbyy-app.github.io/pricing.html
+Updated: 2026-12-04
+
+The ABBYY FineReader price starts at $69 a year on Mac and $99 a year on Windows. Here are the monthly, yearly and three year plans, the break even points and how renewal works.
+
+## Key facts
+
+- Standard: $16 a month, $99 a year
+- Corporate: $24 a month, $165 a year
+- Mac: $69 a year, no monthly plan
+- 3 years: $267, $446, $186
+- Billing: Automatic renewal
+- Volume: From 5 licences, by quote
+- Checked: 2026-12-04
+
+The ABBYY FineReader price is $99 a year for Standard, $165 a year for Corporate and $69 a year for Mac. Windows users can pay monthly at $16 or $24, and three year plans cost $267, $446 and $186. Business quotes start at five licences, and the vendor does not publish those prices.
+
+## All individual plans
+
+Every ABBYY FineReader price below is in US dollars for one Standalone licence, as printed on the vendor's online price page in the copy dated 4 December 2026. Taxes and regional prices may differ at checkout.
+| Edition | Monthly | Yearly | 3 years | 3 year plan, per year |
+|---|---|---|---|---|
+| Standard for Windows | $16 | $99 | $267 | $89.00 |
+| Corporate for Windows | $24 | $165 | $446 | $148.67 |
+| Mac | Not available | $69 | $186 | $62.00 |
+The last column is simple arithmetic: the three year price divided by three. Product registration is required, and payments are processed by the vendor's commerce partners.
+
+## Monthly or yearly: the break even points
+
+Standard costs $96 for six months at the monthly rate and $112 for seven, so the yearly plan wins from the seventh month. Corporate is $144 for six months and $168 for seven, which puts the switch at the same place.
+The monthly plan is the better deal for a short job, such as digitizing a set of boxes over a few weeks. Set a reminder to stop renewal once the job is done. On Mac there is no monthly choice, so the smallest commitment is one year.
+
+## Is the three year plan worth it?
+
+Compared with three yearly payments at today's price, Standard saves $30, Corporate saves $49 and Mac saves $21. That is roughly 10% in each case. In return you commit for longer to software you might outgrow, and you pay up front.
+A plan can be upgraded at any time, either to a longer term or from Standard to Corporate. The vendor says the upgrade price takes account of your current plan and most recent payment. Starting on Standard is therefore a low risk choice; [the Standard and Corporate comparison](standard-vs-corporate.html) shows what would trigger the move.
+
+## Coupons, discounts and volume pricing
+
+No coupon code and no sale price appears on the price page copy read for this guide. Offers come and go, so look at the official page on the day you buy and be wary of sites that promise secret codes.
+- Three year plan: about 10% less than paying yearly.
+- Volume licences: Per Seat, Remote User and Concurrent start at five, Site License at 50, for one or three years. Prices are by request.
+- Education: Campus licences have special pricing for educational organizations.
+- PDF Viewer: organizations buying volume licences can add as many viewer licences as they need at no extra charge.
+
+## Renewal and cancelling
+
+Subscriptions bill automatically according to the plan. On Windows the installation updates itself after the renewal is paid. On Mac a renewal delivers a new licence that must be entered, and renewal inside the product opens two weeks before expiry. See [the Mac edition page](mac.html) for other differences.
+1. Log in to the Checkout account tied to the email address used for the order.
+2. Open My Products.
+3. Choose Stop automatic subscription renewal next to the plan.
+The three steps come from a help article seen in a search extract. Plans bought from a reseller are managed by that reseller, and Mac App Store subscriptions are cancelled through Apple.
+
+## What is published about refunds
+
+The price page read for this guide states no refund window. Search extracts of the vendor's subscription terms say fees are non cancellable and non refundable, except where the terms or local law provide otherwise. For App Store purchases, the help centre says only Apple can refund.
+The notice period is also unclear. The general subscription terms mention 45 days before expiry by written notice, while a product appendix to the licence agreement mentions 24 hours before renewal. Stop renewal well ahead of the date, keep the confirmation and ask support which rule covers your order.
+With no clear money back window, test before paying. [The trial limits](free-trial.html) explain what you can check for free.
+
+## Before you pay
+
+Run the trial, note which Corporate features you used and choose the plan from that list. The official route for both trial and purchase is on [the download page](download.html).
+
+## FAQ
+
+**How much does ABBYY FineReader cost per month?**
+
+Standard is $16 a month and Corporate is $24 a month, both for Windows. The Mac edition has no monthly plan. After six months the yearly Windows plans are cheaper.
+
+**Can I buy a lifetime licence?**
+
+No one time price is shown on the individual price page read on the 4 December 2026 copy. Plans are monthly, yearly or for three years. If you need a perpetual licence, compare other programs.
+
+**Can I move from Standard to Corporate later?**
+
+Yes. Plans bought from the vendor's site can be upgraded under My Products in the Checkout account. The price is based on your current plan and latest payment.
+
+**Is there a FineReader PDF coupon?**
+
+The price page copy read for this guide shows none. The published ways to pay less are the three year plan, volume licensing and education offers. Check the official page for temporary sales.
+
+**Can I get a refund?**
+
+The price page does not state a refund window for direct purchases. Extracts of the subscription terms describe fees as non refundable except where the terms or law say otherwise. App Store refunds are handled by Apple.
+
+## Sources
+
+- [ABBYY: volume licence types, terms and questions](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: help centre, licensing and product support](https://support.abbyy.com/hc/en-us)
+- [ABBYY: product overview with business and individual options](https://pdf.abbyy.com/)
+
+
+---
+
+# ABBYY FineReader download: official trial, requirements and activation
+
+URL: https://abbyy-app.github.io/download.html
+Updated: 2026-12-04
+
+Use this page for the official ABBYY FineReader download. It lists the trial terms, version, system requirements and activation steps before the button takes you to the vendor.
+
+## Key facts
+
+- Windows version: 16
+- Trial: 7 days, 100 pages
+- Payment for trial: Not required
+- Windows: 11 or 10, 64 bit
+- macOS: 12 or later
+- Installer size: Not found on pages read
+- Checked: 2026-12-04
+
+The ABBYY FineReader download is a free 7 day trial for Windows or Mac, limited to 100 pages of conversion. The Windows trial opens the Corporate edition and asks for no payment. You need 64 bit Windows 10 or 11, or macOS 12 or later. A serial number turns the same Windows installation into the paid version.
+
+## What you get
+
+The ABBYY FineReader download for individuals is one Standalone licence. On Windows it has the full Corporate feature set, so you can look at comparison and Hot Folder as well as OCR and editing. On Mac it has the full Mac feature set.
+| Trial | Licences | Time | Pages |
+|---|---|---|---|
+| Windows, individual | 1 Standalone | 7 days | 100 |
+| Windows, business | 5 of one type | 30 days | 500 in total |
+| Mac, individual | 1 Standalone | 7 days | 100 |
+| Mac, business | 5 | 30 days | 500 in total |
+| iOS app | App Store | Not stated | 3 documents |
+What counts against the page limit and what happens at the end is in [the free trial guide](free-trial.html).
+
+## Current version and installer size
+
+The vendor's site calls the Windows product version 16. A search extract of its release listing shows Release 2026.6.3, build 16.26.6.6004. A second search could not confirm it and the listing looked about six months old, so read the build number in the program after installation.
+No installer size appears on the pages read. Plan for the disk space in the table below and not for a guessed file size.
+
+## System requirements
+
+| Item | Windows | Mac |
+|---|---|---|
+| System | Windows 11 or 10, 64 bit | macOS 12 or later, including macOS 26 |
+| Processor | 1 GHz x64, 1.5 GHz or faster recommended | Intel, or Apple silicon through Rosetta 2 |
+| Memory | 2 GB, 4 GB recommended | 4 GB |
+| Disk | 1.6 GB to install plus 1.6 GB free | About 3 GB |
+| Display | 1024 x 768 or higher | Not stated in the extract |
+The figures come from search extracts of the vendor's specification pages and administrator guide. Windows needs an internet connection to activate a serial number. Mac users should also check [the feature limits on macOS](mac.html).
+
+## Install and activate
+
+1. Open the official page: Use the button on this page. Choose Windows or Mac, then the trial for individual use. Skip copies from file sharing sites.
+2. Run the installer: Open the file you received and follow the prompts. Administrator rights may be needed on a work computer.
+3. Start with a small file: Open one or two typical scans first. Converted pages count toward the 100 page limit.
+4. Enter a serial number if you buy: On Windows open the New Task window and choose Help > Activate..., then type the serial number from your purchase confirmation.
+5. Finish activation: Choose activation over the internet. The vendor also documents a licence file method for a computer without a connection.
+According to the trial page extract, no new installation is needed to move from trial to a purchased Windows version. Some functions may switch on or off if you buy a different edition. Prices are in [the plan table](pricing.html).
+
+## If installation or activation fails
+
+- Server error during activation: a firewall or proxy may block the vendor's servers. Its help article says to allow the listed domains and port 443.
+- This serial number cannot be used: the number belongs to another product version, so install the matching version.
+- Licensing Service failed to start: security software is the usual cause, so add the program folders to its exclusions.
+- Error code 123: remove the program fully, then reinstall as administrator.
+These fixes come from search extracts of help centre articles. Open the article for your exact message before changing security settings. Once the program runs, [the OCR walkthrough](ocr-scanned-pdf.html) is the quickest first task.
+
+
+## FAQ
+
+**Is the ABBYY FineReader download free?**
+
+The trial is free for 7 days and 100 pages, with no payment required. Continued full use needs a paid plan. Windows plans start at $16 a month and the Mac plan is $69 a year.
+
+**Do I need a serial number for the trial?**
+
+A reply in the vendor's community, seen in a search extract, says the trial needs no activation if you have not used the trial before. A serial number is needed to unlock the paid version.
+
+**Can I install it on two computers?**
+
+A support article extract says a natural person with a Standalone licence may install on one desktop and one portable computer, but not use both at the same time. A company may use that licence on one computer only.
+
+**Does it run on 32 bit Windows?**
+
+The specification extract lists 64 bit Windows 11 and 10 and an x64 processor. It does not list 32 bit Windows. Check your system type in Windows settings before you start.
+
+**How big is the installer?**
+
+The vendor pages read for this guide do not state a file size. The specification lists 1.6 GB of disk space for a typical Windows installation, plus 1.6 GB free for work.
+
+## Sources
+
+- [ABBYY: product overview, Windows and Mac versions](https://pdf.abbyy.com/)
+- [ABBYY: help centre for Windows and Mac products](https://support.abbyy.com/hc/en-us)
+- [ABBYY: Mac feature overview](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)
+
+
+---
+
+# ABBYY FineReader free trial: 7 days, 100 pages and what comes after
+
+URL: https://abbyy-app.github.io/free-trial.html
+Updated: 2026-12-04
+
+The ABBYY FineReader free trial opens the top Windows edition for a week, with a page limit that can end it sooner. Here is what counts, what stays free and how to use the time.
+
+## Key facts
+
+- Individual trial: 7 days
+- Page limit: 100 converted pages
+- Windows edition: Corporate
+- Business trial: 30 days, 5 licences, 500 pages
+- iOS: 3 free documents
+- Payment details: Not required
+- Checked: 2026-12-04
+
+The ABBYY FineReader free trial lasts 7 days and allows 100 pages of conversion, with no payment required. On Windows it shows the Corporate edition, so some features disappear if you later buy Standard. Organizations can ask for a 30 day trial with five licences and 500 pages in total.
+
+## The two limits
+
+The ABBYY FineReader free trial has a clock and a counter. The clock is 7 days. The counter is 100 pages of conversion. A single long book can use up the counter in one run, so start with short files and treat the trial as a test of quality.
+The Windows trial page, seen in a search extract, is more exact: the limit covers pages saved after OCR, and automated Hot Folder conversion counts too. Editing, commenting and comparison are available for the 7 days in full.
+
+## Individual and business trials
+
+| Point | Individual | Business |
+|---|---|---|
+| Length | 7 days | 30 days |
+| Licences | 1 Standalone | 5, all of one type on Windows |
+| Pages | 100 | 500 in total |
+| Windows edition | Corporate | Corporate, with deployment |
+| Licence types on Windows | Standalone | Per Seat, Remote User or Concurrent |
+| How to get it | Direct trial | Request to the vendor |
+The business trial exists to check deployment on several workstations. If you are one person, the individual trial is simpler. Both versions also exist for Mac, with the full Mac feature set.
+
+## What works after the trial
+
+According to the trial page extract, without a licence the Windows program falls back to a restricted mode: basic viewing, commenting and printing. Entering a serial number unlocks full mode without a fresh installation.
+Remember that the trial shows Corporate. If you buy Standard, comparison and Hot Folder switch off. Read [what separates the two Windows editions](standard-vs-corporate.html) before you grow used to them.
+
+## Is there a free version?
+
+There is no free edition with full OCR on the pages read. Three free things exist around the paid product, and they are often confused with each other.
+- The time limited trial described on this page.
+- Viewing, commenting and printing after the trial ends on Windows.
+- The PDF Viewer for organizations, which comes free with any number of volume licences.
+- On iOS, three free documents before payment.
+A cracked copy is not a fourth option. It breaks the licence, may carry malware and gets no updates or support.
+
+## A plan for the 100 pages
+
+Spread the pages over the kinds of document you actually handle. The table is a suggestion that leaves a reserve for repeats.
+| Sample | Pages | What to look at |
+|---|---|---|
+| Clean printed letters | 10 | Formatting kept in Word |
+| Poor scans or photocopies | 20 | Wrong characters, skew |
+| Tables and invoices | 20 | Rows and columns in Excel |
+| Other languages | 15 | Accents and special letters |
+| One longer report | 20 | Headers, footnotes, page order |
+| Reserve | 15 | Second run with changed settings |
+Compare results against the paper, and note the minutes you spend correcting. That number tells you more than any accuracy claim. [The review](review.html) lists the strengths and limits to look for.
+
+## Before the week ends
+
+- Write down which Corporate features you used at least twice.
+- Check that your scanner and office programs work with it.
+- Save the output you need while the trial is active.
+- Choose a term: monthly for one project, yearly for regular work. [The cost breakdown](pricing.html) has the break even points.
+- No payment details were taken for the trial, so there is nothing to cancel if you stop here.
+
+## Start when your samples are ready
+
+Gather the sample files first, because the clock runs whether or not you work. The official trial is reached from [the download page with requirements](download.html).
+
+## FAQ
+
+**How long is the ABBYY FineReader free trial?**
+
+It lasts 7 days for individuals on Windows and Mac. It also stops converting after 100 pages. Organizations can request a 30 day trial with 500 pages in total.
+
+**Do I need a credit card?**
+
+No. The vendor's price page says the 7 day trial requires no payment. You pay only if you choose a plan.
+
+**Which edition is the Windows trial?**
+
+It is Corporate, the higher Windows edition. That includes document comparison and Hot Folder. Those features are not part of Standard.
+
+**What happens after 7 days?**
+
+The Windows program drops to basic viewing, commenting and printing, according to a search extract of the trial page. A serial number restores full use without reinstalling. Features depend on the edition you buy.
+
+**Can I restart the trial?**
+
+A community reply seen in a search extract says the trial runs for those who have not used it before. No extension is described on the pages read. A one month Windows plan is the paid way to continue testing.
+
+## Sources
+
+- [ABBYY: product overview and trial entry points](https://pdf.abbyy.com/)
+- [ABBYY: free PDF Viewer and business licence terms](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: help centre](https://support.abbyy.com/hc/en-us)
+
+
+---
+
+# FineReader PDF Standard vs Corporate: which Windows edition to buy
+
+URL: https://abbyy-app.github.io/standard-vs-corporate.html
+Updated: 2026-12-04
+
+FineReader PDF Standard vs Corporate comes down to two features: document comparison and automated conversion. Everything else that most people need is in Standard.
+
+## Key facts
+
+- Standard: $99 a year
+- Corporate: $165 a year
+- Difference: $66 a year, $8 a month
+- Corporate adds: Compare, Hot Folder
+- Hot Folder cap: 5,000 pages per 30 days
+- Concurrent licences: Corporate only
+- Checked: 2026-12-04
+
+In FineReader PDF Standard vs Corporate, Corporate has the same features as Standard plus document comparison and automated processing with Hot Folder. It costs $165 a year against $99. Choose Standard unless you compare document versions or need files converted on a schedule, since you can upgrade later.
+
+## The difference in one table
+
+FineReader PDF Standard vs Corporate is a short comparison because both editions share OCR, conversion, editing, forms, protection and signing. A support article seen in a search extract puts the difference as automated document processing and the Compare Documents feature.
+| Point | Standard | Corporate |
+|---|---|---|
+| OCR and conversion | Yes | Yes |
+| Edit, organize, protect, sign | Yes | Yes |
+| Compare documents | No | Yes |
+| Hot Folder and automated tasks | No | Yes, 5,000 pages per 30 days |
+| Conversion in the main window | No page limit | No page limit |
+| Monthly price | $16 | $24 |
+| Yearly price | $99 | $165 |
+| 3 year price | $267 | $446 |
+| Concurrent licence | Not available | Available |
+The page cap applies only to Hot Folder. A vendor page seen in a search extract says converting several documents through the New Task window is unlimited in both editions.
+
+## What document comparison does
+
+Compare Documents looks for text differences between two versions of a file, across formats and including scans. It suits contracts that leave as Word and return as a signed scan, where an altered figure is easy to miss. The user guide extract lists 37 comparison languages.
+1. Open Compare Documents: Start it from the New Task window, the Start menu, the PDF Editor or by right clicking files in Windows Explorer.
+2. Load both versions: Open one version in each pane.
+3. Choose the language: Set the document language on the Compare tab.
+4. Run the comparison: Click Compare and wait for the list on the Differences tab.
+5. Review and save: Check each highlighted difference, then use Save: Word with Track Changes, PDF with comments or a Word table.
+When a scan is involved, a saved Word file is a recognized copy and may carry recognition errors. Confirm important differences against the original.
+
+## What Hot Folder does
+
+Hot Folder watches a folder and converts what arrives. In the version 16 guide, seen in a search extract, you click New, name the task, set the schedule, choose the input folder or OCR project, define the output and click Create Task. A task can run once, every minute, daily, weekly or monthly.
+Two conditions limit it. The computer must be on and you must be logged on, and processing is capped at 5,000 pages per 30 days using up to two processor cores. For larger volumes the vendor sells a separate server product.
+
+## A simple rule for choosing
+
+- One person, occasional scans: Standard.
+- Lawyers, purchasing or audit staff who check versions: Corporate.
+- A shared scanner that fills a folder every day: Corporate, within the page cap.
+- A network pool where fewer people work at once than have it installed: Corporate with Concurrent licences.
+- Only converting batches by hand: Standard, because the main window has no page limit.
+If you mainly need Word output from scans, [the scanned PDF guide](ocr-scanned-pdf.html) applies to both editions.
+
+## Licence types for organizations
+
+Standard and Corporate are both sold as Per Seat and Remote User licences from five, and as a Site License from 50. Concurrent licences, counted by simultaneous users on a local network, exist for Corporate only. Prices are by request, for one or three years.
+For virtual desktops, the licensing page points to Remote User, counted per named user. A company comparing this with Adobe plans can read [the Acrobat comparison](vs-adobe-acrobat.html).
+
+## Start low and upgrade
+
+A plan bought on the vendor's site can be moved from Standard to Corporate under My Products in the Checkout account, with Upgrade now. The price takes your current plan and last payment into account. The reverse move is not described on the pages read.
+That makes Standard the safer start when you are unsure. Compare terms on [the list of plan prices](pricing.html), then test both sets of features in the trial, which is linked from [the download page](download.html).
+
+## FAQ
+
+**Does FineReader PDF Standard include Compare Documents?**
+
+No. The vendor's support article and price page place document comparison in Corporate. Standard covers OCR, conversion, editing and protection.
+
+**What is the 5,000 page limit?**
+
+It is the number of pages Hot Folder may process automatically, and it resets every 30 days. It does not limit conversion that you start by hand. Both Windows editions convert without a page cap in the main window.
+
+**How much more is Corporate?**
+
+It costs $66 more a year, $8 more a month and $179 more on the three year plan. The figures come from list prices on the vendor's page copy dated 4 December 2026.
+
+**Can I upgrade from Standard to Corporate?**
+
+Yes, plans bought from the vendor's site can be upgraded under My Products in the Checkout account. If you bought from a reseller, ask the reseller. The upgrade price depends on your present plan.
+
+**Does Hot Folder run when I am logged out?**
+
+No. The version 16 guide extract says the computer must be on and you must be logged on for tasks to start. Plan a dedicated workstation if tasks must run overnight.
+
+## Sources
+
+- [ABBYY: licence types, minimums and edition availability](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: feature overview, comparison and conversion routines](https://pdf.abbyy.com/how-to/)
+- [ABBYY: help centre for the Windows product](https://support.abbyy.com/hc/en-us)
+
+
+---
+
+# ABBYY FineReader for Mac: what it does and what it leaves out
+
+URL: https://abbyy-app.github.io/mac.html
+Updated: 2026-12-04
+
+ABBYY FineReader for Mac is an OCR and conversion app with a PDF viewer. It costs less than the Windows editions because it does less PDF work.
+
+## Key facts
+
+- Price: $69 a year, $186 for 3 years
+- Monthly plan: Not available
+- System: macOS 12 or later
+- OCR languages: Up to 198
+- PDF creation: From scans and paper only
+- Trial: 7 days, 100 pages
+- Checked: 2026-12-04
+
+ABBYY FineReader for Mac converts scans, images and PDFs into searchable PDF, Word, Excel and other formats, and it lets you view and comment on PDFs. It costs $69 a year or $186 for three years. The vendor says the OCR matches Windows but the PDF feature set is limited.
+
+## What the Mac app does
+
+ABBYY FineReader for Mac is built around recognition. The vendor's Mac page lists converting paper, scans and images into searchable PDFs or editable files, with up to 198 languages. It can also process existing PDFs so that their text becomes searchable, which helps with archives.
+- OCR and conversion: Word, Excel and more than 15 other formats from scans and PDFs.
+- Searchable PDF: PDF to PDF conversion adds searchable text for archiving.
+- iPhone and iPad capture: Take document pictures through Continuity Camera or import earlier ones.
+- View and annotate: Read PDFs, highlight text, add comments and reply to them.
+- Protect created files: Set password protection on PDFs the app creates.
+- Dark Mode: Listed by the vendor together with Continuity Camera support.
+
+## What is missing compared with Windows
+
+The price page comparison adds conditions in the Mac column. They matter more than the shared name suggests.
+| Task | Windows editions | Mac edition |
+|---|---|---|
+| Create PDFs | Yes | From scans and paper only |
+| Protect PDFs | Password, redaction, signatures | Password after PDF creation only |
+| Edit and organize PDFs | On the Windows feature page | Not on the Mac feature page |
+| Compare documents | Corporate | Not on the Mac feature page |
+| Hot Folder | Corporate | Not included |
+| Monthly plan | Yes | No |
+| Volume licence types | Several | Per Seat only |
+The Hot Folder line comes from a reply by vendor support in its community, seen in a search extract. If you need to change text inside PDFs on a Mac, [the list of alternatives](alternatives.html) is the better starting point.
+
+## Mac requirements
+
+- macOS 12 or later, with macOS 26 named in the specification.
+- Intel Mac, or Apple silicon through Rosetta 2.
+- 4 GB of memory.
+- About 3 GB of disk space for a typical installation.
+- A scanner or multifunction printer needs Image Capture support; a camera or phone also works.
+These come from a search extract of the vendor's Mac specification page. Rosetta 2 is worth noting on an Apple silicon computer: check whether a newer release runs natively if that matters to you.
+
+## Convert a scan to Word on a Mac
+
+1. Open Quick Conversion: Start the app and choose the Quick Conversion tab.
+2. Pick the format: Click Microsoft Word or Microsoft Excel. All Formats offers other types and layout settings.
+3. Save the result: Choose a location and export the file.
+4. Use the advanced route for hard scans: Import the images into a new OCR project, adjust them in the Image Editor, click Recognize and finish with Export.
+The steps are from an older vendor article seen in a search extract, so labels may differ in your release. Resolution and language advice in [the OCR guide](ocr-scanned-pdf.html) applies on both systems.
+
+## Price, renewal and the App Store
+
+The Mac plan is $69 a year or $186 for three years, which is $62 a year. It costs $30 a year less than Standard on Windows. A Mac licence is a separate product from the Windows editions in the vendor's table.
+Renewal works differently from Windows: a new licence is delivered and must be entered, and renewal inside the product opens two weeks before expiry. A subscription bought in the App Store is tied to the Apple ID, so cancelling and refunds go through Apple. The [general review](review.html) covers the wider pros and cons.
+
+## Who it suits
+
+It suits a Mac user who wants searchable archives and Word or Excel files from paper. It does not suit someone who needs signing, redaction or version comparison on macOS. Test tables and poor scans first, within the limits in [the trial guide](free-trial.html).
+Requirements and the official link are on [the download page](download.html).
+
+## FAQ
+
+**Is ABBYY FineReader available for Mac?**
+
+Yes. It is sold as a separate Mac edition for $69 a year or $186 for three years. It focuses on OCR, conversion, viewing and comments.
+
+**Can the Mac edition edit PDF text?**
+
+The Mac feature page lists viewing and annotating, not text editing as on Windows. The vendor describes the Mac PDF feature set as limited. Use the trial to check the exact task you need.
+
+**Does it run on Apple silicon?**
+
+The specification extract says it runs on Intel Macs and on Apple silicon through Rosetta 2. It needs macOS 12 or later and 4 GB of memory. Check the current specification before buying.
+
+**Is there a monthly Mac plan?**
+
+No. The price page marks the monthly plan as not available for Mac. The shortest paid term is one year.
+
+**Does one licence cover Windows and Mac?**
+
+The price page lists the Mac edition and the Windows editions as separate products with separate prices. No combined plan appears on the page copy read for this guide.
+
+## Sources
+
+- [ABBYY: Mac feature overview](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)
+- [ABBYY: volume licensing and Mac availability](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: help centre for the Mac product](https://support.abbyy.com/hc/en-us)
+
+
+---
+
+# How to OCR a scanned PDF in ABBYY FineReader
+
+URL: https://abbyy-app.github.io/ocr-scanned-pdf.html
+Updated: 2026-12-04
+
+How to OCR a scanned PDF in ABBYY FineReader on Windows: convert it to Word, make it searchable, or use the OCR Editor when the scan is difficult.
+
+## Key facts
+
+- To Word: Open > Convert to Microsoft Word
+- To searchable PDF: Recognize Document, CTRL+SHIFT+R
+- Hard pages: OCR Editor
+- Scan resolution: 300 dpi
+- Small print: 400 to 600 dpi
+- Version: 16 for Windows
+- Checked: 2026-12-04
+
+To OCR a scanned PDF in ABBYY FineReader on Windows, choose Convert to Microsoft Word on the Open tab of the New Task window if you want editable text. If you want to keep a PDF, open it and use Recognize Document, or press CTRL+SHIFT+R, to add a permanent text layer. Use the OCR Editor for pages that need correction.
+
+## Choose the right route
+
+Before you OCR a scanned PDF in ABBYY FineReader, decide what you want at the end. The vendor divides PDFs by how they were made: some hold real text, while a scan is a picture of the page and its content stays locked until recognition. The route depends on whether you want to edit, search or repair.
+| You want | Use | Result |
+|---|---|---|
+| Text to edit | Convert to Microsoft Word | Word file |
+| Same pages, searchable | Recognize Document | PDF with text layer |
+| Control over layout and errors | OCR Editor | Checked output in your format |
+| Text for a moment | Background recognition | Temporary search and copy |
+Menu names below come from search extracts of the version 16 user guide. Labels can shift slightly between builds.
+
+## Convert a scanned PDF to Word
+
+1. Open the task: In the New Task window click the Open tab, then click Convert to Microsoft Word.
+2. Select the files: Choose one or more scanned PDFs in the dialog box.
+3. Set the layout: Under Keep formatting, pick an exact copy to preserve the look or an editable layout if you plan to rewrite the text.
+4. Check the languages: Make sure the OCR languages match the document.
+5. Convert: Click Convert to Word.
+6. Choose the folder: Specify the destination folder and review the file before you send it on.
+Microsoft Word users can also start from Word: a help page lists a Convert to Word button on the program's own tab in Word.
+
+## Make a scanned PDF searchable
+
+1. Open the PDF: Open the scan in the PDF Editor.
+2. Start recognition: Choose Document > Recognize Document > Recognize Document..., or press CTRL+SHIFT+R.
+3. Choose the languages: Select the languages used in the document.
+4. Consider image processing: Turn it on for skewed or noisy scans. It may change how the page looks.
+5. Recognize and save: Click Recognize, then save the PDF so that the text layer stays in the file.
+Opening a scan also starts background recognition by default. That layer is temporary and is not available in other programs, so run Recognize Document when the file will be shared or archived. For a few pages only, select them and use Recognize Selected Pages.
+
+## Use the OCR Editor for difficult pages
+
+Open it from New Task > Open > OCR Editor. Here you can check recognition areas, verify recognized text and clean the page images. It is the right place for columns, mixed tables and pictures, or pages where the automatic layout went wrong.
+- Check that each text block, table and picture has the right area.
+- Correct uncertain words before export.
+- If the program asks for higher resolution, use Edit > Edit Page Images and Detect Optimal Resolution, then recognize again.
+Both Windows editions include these tools. Scheduled conversion without a person needs Hot Folder, described in [the edition comparison](standard-vs-corporate.html).
+
+## Fix poor recognition
+
+| Symptom | Likely cause | What the vendor advises |
+|---|---|---|
+| Many wrong letters | Wrong language | Set the correct OCR languages |
+| Small print unreadable | Low resolution | Rescan at 400 to 600 dpi for 8 points or smaller |
+| Slow processing | Resolution too high | Stay at or below 600 dpi; 300 dpi is the usual value |
+| Faded or uneven print | Black and white scan | Use grayscale |
+| Skewed page | Scanner feed | Enable image processing |
+| Bad existing text layer | Earlier poor OCR | Use the recognition mode that applies OCR again |
+Choose only the languages that occur in the file. Guide extracts warn that more than five languages can slow recognition and reduce its quality. This advice comes from help pages for several versions, so menu positions may differ.
+
+## On a Mac, and during the trial
+
+The Mac app uses Quick Conversion and an advanced OCR project in place of the New Task window; see [the Mac edition guide](mac.html). During a trial, converted pages count toward a 100 page limit, so try one page before a long document. [Trial rules](free-trial.html) explain the counter.
+If the program is not installed yet, start from [the official download route](download.html).
+
+## FAQ
+
+**How do I convert a scanned PDF to Word?**
+
+On Windows open the New Task window, click the Open tab and choose Convert to Microsoft Word. Select the file, check the languages and layout, then click Convert to Word. Review the result, because recognition can misread poor scans.
+
+**How do I make a PDF searchable?**
+
+Open it in the PDF Editor and use Recognize Document or press CTRL+SHIFT+R. Choose the languages and click Recognize. Save the file so that the text layer remains available in other programs.
+
+**Why is the text not searchable in another program?**
+
+Background recognition adds only a temporary layer inside the PDF Editor. Other programs do not see it. Run Recognize Document and save the PDF to keep the layer.
+
+**What resolution should I scan at?**
+
+The vendor's help advises 300 dpi for usual documents. For text of 8 points or smaller, it suggests 400 to 600 dpi. Values above 600 dpi slow recognition without much improvement.
+
+**Can it read handwriting?**
+
+The learning pages read for this guide describe recognition of printed text. No support for general handwriting is claimed there. Test a page in the trial if handwriting matters to you.
+
+## Sources
+
+- [ABBYY learning center: OCR, types of PDF and conversion](https://pdf.abbyy.com/learning-center/)
+- [ABBYY: Windows OCR and conversion features](https://pdf.abbyy.com/how-to/)
+- [ABBYY: Mac conversion features](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)
+
+
+---
+
+# ABBYY FineReader vs Adobe Acrobat: which one fits your documents
+
+URL: https://abbyy-app.github.io/vs-adobe-acrobat.html
+Updated: 2026-12-04
+
+ABBYY FineReader vs Adobe Acrobat is a choice between a program centred on scans and one centred on the PDF format. Price, OCR, comparison and platform settle it.
+
+## Key facts
+
+- FineReader Standard: $99 a year
+- FineReader Corporate: $165 a year
+- Acrobat Standard: $14.99 a month, annual plan
+- Acrobat Pro: $19.99 a month, annual plan
+- Scans first: FineReader
+- Mac PDF editing: Acrobat
+- Checked: 2026-12-04
+
+In ABBYY FineReader vs Adobe Acrobat, choose FineReader on Windows if you mostly process scans, compare scanned versions or want the lower yearly price. Choose Acrobat if you edit PDFs on a Mac, collect e signatures or already work in Adobe services. Corporate is $165 a year, while Acrobat Pro comes to $239.88 at the annual plan rate seen.
+
+## The short comparison
+
+For ABBYY FineReader vs Adobe Acrobat, the first column below uses vendor prices from the page copy dated 4 December 2026. The Acrobat column uses search extracts of Adobe pages, which were not opened in full, and Adobe announced price changes in some countries from August 2026. Confirm both before buying.
+| Point | FineReader PDF | Adobe Acrobat |
+|---|---|---|
+| Entry plan | Standard, $99 a year | Standard, $14.99 a month billed monthly, $179.88 over a year |
+| Higher plan | Corporate, $165 a year | Pro, $19.99 a month billed monthly, $239.88 over a year |
+| Month by month on Windows | $16 or $24 | Not shown in the extracts read |
+| OCR | 198 languages, per vendor | Standard has two modes, Pro has all three |
+| Version comparison | Corporate, including scans | Pro |
+| Automation | Hot Folder, Corporate | Action Wizard, Pro |
+| Windows | 11 and 10, 64 bit | 11, and 10 from version 1809 |
+| Mac | Separate edition, limited PDF tools | macOS 13 or later |
+| Trial | 7 days, 100 pages | Not checked |
+The yearly Acrobat totals are twelve times the monthly price.
+
+## OCR and scanned files
+
+Recognition is the stronger reason to choose the specialist. It offers an OCR Editor for checking areas and text, and its vendor lists 198 recognition languages. Adobe's help, in an extract, says Acrobat Standard handles Searchable Image and Searchable Image and Text, but the mode that makes a scan's text and images editable is not included there. Pro has it.
+That means buying Acrobat Standard to edit scans can disappoint. Compare Acrobat Pro with either Windows edition for that task. Language by language accuracy was not measured here.
+
+## Comparing document versions
+
+Both higher plans compare files. Corporate compares documents in different formats, scans included, and can save the differences to Word with Track Changes. Adobe says Acrobat Pro can compare PDFs to review differences.
+The vendor claims Acrobat cannot export a comparison to Word in that way. This is a competitor's statement, based on its own table dated 29 August 2024 in the extract, so test your case in both.
+
+## Automation and everyday PDF work
+
+Hot Folder runs conversion on a schedule, up to 5,000 pages per 30 days. Acrobat Pro's Action Wizard runs a sequence of tasks on several PDFs, such as OCR, redaction and watermarks. They solve different problems: unattended input against repeatable steps you start.
+For editing, forms and protection, both programs cover common work on Windows. Acrobat Pro adds e signature services and belongs to a larger set of Adobe tools. Redaction is listed in Adobe's Pro plan, and is part of the Windows features on the other side.
+
+## Cost over one year
+
+At the prices above, Standard is $80.88 cheaper than Acrobat Standard, and Corporate is $74.88 cheaper than Acrobat Pro. A two month job costs $32 with Standard on the monthly plan, which is the larger saving for short work.
+Cancelling also differs. An Adobe extract says a fee of up to half the remaining annual commitment applies after 14 days. The other vendor's price page states no refund window. Read [the renewal and refund notes](pricing.html) before you subscribe.
+
+## Which one to pick
+
+- Paper archive on Windows: FineReader Standard.
+- Contracts returning as scans: FineReader Corporate.
+- PDF text editing on macOS: Acrobat.
+- E signature collection: Acrobat.
+- A one time licence: neither, so see [programs sold without a subscription](alternatives.html).
+For a wider judgement with pros and cons, read [the full review](review.html).
+
+## Test the deciding task
+
+Pick the one task that matters most and run it in both programs. The Windows trial of the OCR program opens Corporate, so it is a fair match for Acrobat Pro. Its requirements and official link are on [the download page](download.html).
+
+## FAQ
+
+**Is ABBYY FineReader better than Adobe Acrobat?**
+
+It is the stronger fit for scans, recognition languages and comparing scanned versions on Windows. Acrobat fits better for PDF editing on a Mac and e signature work. The choice depends on which task you do most.
+
+**Is FineReader cheaper than Acrobat?**
+
+At the prices read, yes. Corporate costs $165 a year against $239.88 for Acrobat Pro on an annual plan billed monthly. Adobe figures came from search extracts and can vary by country.
+
+**Can Acrobat Standard OCR scans?**
+
+Adobe help says Standard supports Searchable Image and Searchable Image and Text. It does not support Editable Text and Images on scans. Acrobat Pro supports all three modes.
+
+**Can both compare documents?**
+
+Yes, in their higher plans: Corporate and Acrobat Pro. Corporate works across formats and scans. Adobe describes comparing PDFs to review differences.
+
+**Which one should Mac users choose?**
+
+Choose Acrobat if you need to edit PDF text on macOS. The Mac edition of FineReader is mainly OCR, conversion, viewing and comments. At $69 a year it can still be the cheaper OCR tool.
+
+## Sources
+
+- [ABBYY: product questions, competitors and licence types](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: Windows features including comparison and redaction](https://pdf.abbyy.com/how-to/)
+- [ABBYY: Mac feature overview](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)
+
+
+---
+
+# ABBYY FineReader alternatives: 7 OCR and PDF programs to compare
+
+URL: https://abbyy-app.github.io/alternatives.html
+Updated: 2026-12-04
+
+The best ABBYY FineReader alternatives depend on why you want to switch: a one time licence, Mac editing, a lower price or a wider PDF service.
+
+## Key facts
+
+- Programs compared: 7
+- One time licence: Readiris, Power PDF, PDFelement, Foxit
+- Closest for scans: Readiris
+- Broadest service: Adobe Acrobat
+- FineReader baseline: $99 a year, Standard
+- Competitor prices: From search extracts
+- Checked: 2026-12-04
+
+The main ABBYY FineReader alternatives are Adobe Acrobat, Foxit PDF Editor, Nitro PDF Pro, Tungsten Power PDF, Wondershare PDFelement, Readiris and Soda PDF. The vendor names these rivals on its own site, some under older names. Choose Readiris or Power PDF for a one time licence, and Acrobat for a wide PDF service.
+
+## The seven alternatives in one table
+
+These ABBYY FineReader alternatives follow the competitor list in the vendor's own product questions, where Power PDF still carries the Kofax name and Foxit appears as PhantomPDF. Prices come from search extracts of each company's pages, in US dollars, and were not confirmed at checkout.
+| Program | Price seen | Licence | OCR note |
+|---|---|---|---|
+| Adobe Acrobat Pro | $19.99 a month, annual plan | Subscription | All three scan modes in Pro |
+| Foxit PDF Editor | $129.99 a year | Subscription; version 14 at $209.99 once | Included |
+| Nitro PDF Pro | Prices differ between its pages | Check with the vendor | Automatic, manual or batch |
+| Tungsten Power PDF | $129 or $179 once | Perpetual | Confirm for retail editions |
+| Wondershare PDFelement | About $80 to $90 a year | Subscription or about $130 to $140 once | Confirm for your plan |
+| Readiris PDF | $99 or $149 once | Lifetime, one computer | Core purpose |
+| Soda PDF | Prices differ between its pages | Subscription only | Search or editing, by tier |
+
+## How to choose by reason
+
+- You dislike subscriptions: Readiris, Power PDF, PDFelement or Foxit's perpetual version.
+- You edit PDFs on a Mac: start with Acrobat, then check current Mac features of the others.
+- You want cheaper yearly PDF editing: check PDFelement.
+- You need OCR above everything: test Readiris beside FineReader on the same pages.
+- You need e signatures for a team: Acrobat or Foxit PDF Editor+.
+Before you leave, make sure the reason is real. Standard is $99 a year and has a monthly option, as [the price comparison of all plans](pricing.html) shows.
+
+## Subscription alternatives
+
+Adobe Acrobat is the reference product for PDF work, with the mode for editing scans in Pro. It costs more per year than either Windows edition at the prices seen. [The Acrobat comparison](vs-adobe-acrobat.html) goes into detail.
+Foxit lists PDF Editor at $129.99 a year and PDF Editor+ at $159.99, with OCR in both and eSign envelopes in the higher plan. An older Foxit comparison table lists document comparison in both.
+Soda PDF sells plans for Windows desktop, the browser or both and says it has no perpetual licence. OCR search is in Pro and Team, while editing scanned text is in Business. Its own pages show several prices, so trust only the live page.
+
+## One time licence alternatives
+
+Readiris PDF lists Essential at $99 and Elite at $149 for a lifetime licence on one PC or Mac. It is the closest match in spirit because OCR is its main purpose.
+Tungsten Power PDF lists Standard at $129 and Advanced at $179 for Windows as perpetual licences. Future upgrades are not included with the retail licence. The retail pages seen did not mention OCR, so confirm it first.
+PDFelement offers a perpetual licence for version 13 alongside its yearly plan. Later major versions are not included, according to its page. Nitro showed conflicting one time and subscription prices, so ask which product you would receive.
+
+## When FineReader remains the better choice
+
+Stay with it if you need recognition in an unusual language, Word Track Changes output from a comparison with a scan, or scheduled conversion within 5,000 pages every 30 days. These were the hardest to match from the published descriptions read, though the rivals were not examined feature by feature.
+On macOS the balance changes, because the Mac edition has a limited PDF toolset. Read [the Mac feature limits](mac.html) before you pay for either.
+
+## A fair way to compare
+
+1. Pick five to ten of your own pages, including a bad scan and a table.
+2. Run the same pages through two programs.
+3. Count corrections and time for each result.
+4. Check the price for two years, including renewals or upgrades.
+5. Read the cancellation terms before paying.
+For the baseline, use [the 7 day trial and its page rules](free-trial.html). The official route, with requirements, is on [the download page](download.html).
+
+## FAQ
+
+**What is the best alternative to ABBYY FineReader?**
+
+Readiris is the closest if OCR is your main task and you want a one time licence. Acrobat Pro is the broader choice for PDF services and Mac editing. Test two of them on the same scans before deciding.
+
+**Is there a free alternative?**
+
+This page compares paid programs, most of which offer a trial. A free PDF reader covers viewing but usually not full OCR and conversion. Check the limits of any free tool before uploading private documents.
+
+**Which alternatives have a lifetime licence?**
+
+Extracts show one time licences for Readiris PDF, Tungsten Power PDF, Wondershare PDFelement and Foxit PDF Editor 14. Major upgrades may cost extra. Check the licence wording for your edition.
+
+**Are the competitor prices current?**
+
+They come from search extracts of company pages gathered for the 4 December 2026 check. Some companies showed several prices. Confirm the figure on the live page before you buy.
+
+**Which alternative is closest to Corporate?**
+
+Acrobat Pro is the nearest broad match, because it has document comparison and the Action Wizard. Its comparison and automation work differently. Try both on a scanned contract if that is your main use.
+
+## Sources
+
+- [ABBYY: competitor list and product questions](https://pdf.abbyy.com/licensing/pricing/)
+- [ABBYY: Windows feature overview](https://pdf.abbyy.com/how-to/)
+- [ABBYY: Mac feature overview](https://pdf.abbyy.com/finereader-pdf-for-mac/how-to/)

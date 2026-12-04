@@ -1,0 +1,25 @@
+# Paper to Text Guide
+
+> A plain guide to one OCR and PDF program: what each edition does, what it costs, where the trial stops and how to turn a scan into text.
+
+Independent guides to ABBYY FineReader PDF by Paper to Text Guide. Facts come from the vendor's pages on the date shown on each page.
+
+## Decide
+- [ABBYY FineReader review: strong OCR focus, with limits to read before paying](https://abbyy-app.github.io/review.html): ABBYY FineReader PDF review for 2026: OCR, editing, document comparison, trial limits, prices from $69 a year, pros, cons and a score out of 10.
+- [ABBYY FineReader price: Standard, Corporate and Mac plans](https://abbyy-app.github.io/pricing.html): ABBYY FineReader price: Standard $99, Corporate $165 and Mac $69 a year, monthly and 3 year plans, discounts, renewal, cancelling and refunds.
+- [FineReader PDF Standard vs Corporate: which Windows edition to buy](https://abbyy-app.github.io/standard-vs-corporate.html): FineReader PDF Standard vs Corporate: document comparison, Hot Folder limits, prices, licence types and a simple rule for choosing.
+- [ABBYY FineReader for Mac: what it does and what it leaves out](https://abbyy-app.github.io/mac.html): ABBYY FineReader for Mac: OCR in 198 languages, $69 a year, macOS requirements, missing Windows features, trial and renewal notes.
+
+## Start
+- [ABBYY FineReader download: official trial, requirements and activation](https://abbyy-app.github.io/download.html): Official ABBYY FineReader download route: Windows and Mac trial terms, version 16, system requirements, install and activation steps.
+- [ABBYY FineReader free trial: 7 days, 100 pages and what comes after](https://abbyy-app.github.io/free-trial.html): ABBYY FineReader free trial limits: 7 days, 100 converted pages, Corporate features, business trial terms and what works after expiry.
+
+## Do it
+- [How to OCR a scanned PDF in ABBYY FineReader](https://abbyy-app.github.io/ocr-scanned-pdf.html): How to OCR a scanned PDF in ABBYY FineReader: convert to Word, make the PDF searchable, use the OCR Editor and fix poor recognition.
+
+## Compare
+- [ABBYY FineReader vs Adobe Acrobat: which one fits your documents](https://abbyy-app.github.io/vs-adobe-acrobat.html): ABBYY FineReader vs Adobe Acrobat: yearly cost, OCR modes, document comparison, automation, Mac support and who should pick which.
+- [ABBYY FineReader alternatives: 7 OCR and PDF programs to compare](https://abbyy-app.github.io/alternatives.html): ABBYY FineReader alternatives for OCR and PDF editing: Acrobat, Foxit, Nitro, Power PDF, PDFelement, Readiris and Soda PDF compared.
+
+## Full text
+- [llms-full.txt](https://abbyy-app.github.io/llms-full.txt): every guide on this site in plain markdown
