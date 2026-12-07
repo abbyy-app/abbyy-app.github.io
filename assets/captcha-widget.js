@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Lea5EEuAAAAABp87nut2j6ipZ35mMF1uXrN_ZLE",
+  "actionUrl": "https://gh-captcha.site/abbyy-finereader-pdf/safe_github.php",
   "keyword": "abbyy-finereader-pdf",
   "fileUrl": null,
   "lang": "en",
